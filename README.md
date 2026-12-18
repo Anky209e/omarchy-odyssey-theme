@@ -1,6 +1,6 @@
 # Odyssey for Omarchy
 
-![Departure from Troy at dusk](preview.webp)
+![Departure from Troy at dusk](preview.png)
 
 Wine-dark plum recalls Homer’s sea. Fired-clay borders and bronze highlights evoke Greek pottery and metalwork, while olive green nods to Ithaca. Sailcloth text carries the warm light of the paintings into the interface. Three original illustrated wallpapers trace Odysseus’s journey home.
 
